@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple sun + cloud icon -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M54,30c-8,0 -14.5,6.5 -14.5,14.5c0,1.2 0.15,2.4 0.4,3.5C35,49.5 30,55.5 30,63c0,9.4 7.6,17 17,17h28c8.3,0 15,-6.7 15,-15c0,-7.2 -5.1,-13.3 -12,-14.7c0.3,-1.2 0.5,-2.5 0.5,-3.8C78.5,36.5 72,30 54,30z"/>
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M70,28m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0"/>
+</vector>
